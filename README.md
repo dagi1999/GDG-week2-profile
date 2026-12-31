@@ -1,32 +1,28 @@
 # Movies Guide
 
-A simple two page profile website built with only HTML.
+A simple two-page movie website built with only HTML. I made it to practise HTML basics in the GDG AASTU web development sessions.
 
 ## Pages
 
-- **Home page** (`index.html`): About me, Skills and Goals.
-- **Movie details** (`More me/more.html`): details about my self and links that I used
+- **Home page** (`index.html`): my top 5 ranking, a movie poster and a glossary of movie terms
+- **Movie details** (`movies/featured.html`): details about Interstellar, including its genres and cast
 
-## What I practised on this task
+## What I practised
 
-- secondary path like `../image.png`
-- jumping links 
-
+- Headings and paragraphs
+- Ordered, unordered, nested and description lists
+- Images with alt text
+- Jump links, internal links and external links
+- Relative paths, such as `../index.html`
 
 ## Folder structure
 
 ```
-movies-guide/
+week2-profile/
 ├── index.html
 ├── README.md
-├── images/
-│   └── interstellar.jpg
-└── movies/
-    └── featured.html
+├── Pages/
+│   └── more.html
+└── images/
+    └── profile.png
 ```
-
-## How to open it
-
-1. Download or clone this repository.
-2. Open the folder in VS Code.
-3. Open `index.html` with Live Server, or double-click it to open it in your browser.
