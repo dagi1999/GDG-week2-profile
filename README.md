@@ -1,4 +1,7 @@
-# Movies Guide
+# Name:Dagmawi Wubshet
+# Group2
+
+# First Profile website
 
 A simple two-page movie website built with only HTML. I made it to practise HTML basics in the GDG AASTU web development sessions.
 
