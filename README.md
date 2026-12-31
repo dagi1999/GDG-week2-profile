@@ -7,16 +7,14 @@ A simple two-page movie website built with only HTML. I made it to practise HTML
 
 ## Pages
 
-- **Home page** (`index.html`): my top 5 ranking, a movie poster and a glossary of movie terms
-- **Movie details** (`movies/featured.html`): details about Interstellar, including its genres and cast
+- **Home page** (`index.html`): About me, Skills, Goals.
+- **Second page details** (`Pages/more.html`): details About me my hobbies, Tools that helped me and my interests in this world.
 
 ## What I practised
 
-- Headings and paragraphs
-- Ordered, unordered, nested and description lists
-- Images with alt text
-- Jump links, internal links and external links
-- Relative paths, such as `../index.html`
+- description lists
+- Jump links, External Links
+- Relative paths, like `../profile.png` , `./more.html`
 
 ## Folder structure
 
